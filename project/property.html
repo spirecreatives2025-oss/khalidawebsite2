@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Property — Khalida Realty</title>
+<link rel="icon" type="image/svg+xml" href="assets/khalida-pin.svg" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body data-screen-label="04 Property Detail">
+
+  <header class="topnav">
+    <div class="topnav-inner">
+      <a href="index.html" class="brand" aria-label="Khalida Realty home"><img src="assets/khalida-mark-compact.png" alt="Khalida Realty" /></a>
+      <nav class="navlinks">
+        <a href="index.html" class="navlink">Home</a>
+        <a href="about.html" class="navlink">About Us</a>
+        <a href="properties.html" class="navlink">Listings</a>
+        <a href="about.html#team" class="navlink">Our Team</a>
+        <a href="contact.html" class="navlink">Contact Us</a>
+      </nav>
+      <div class="nav-cta">
+        <button class="icon-btn" aria-label="Saved listings">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn-primary">Contact agent</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" style="padding-top: 24px;">
+    <div class="crumbs" style="font-size: 9px; color: var(--color-muted); margin-bottom: 12px;">
+      <a href="index.html" style="color: inherit;">Home</a>
+      <span style="margin: 0 8px;">›</span>
+      <a href="properties.html" style="color: inherit;">Listings</a>
+      <span style="margin: 0 8px;">›</span>
+      <span id="crumb-title" style="color: var(--color-ink); font-weight: 500;">Loading…</span>
+    </div>
+
+    <div class="detail-head">
+      <div>
+        <h1 id="d-title">Loading…</h1>
+        <div class="loc"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> <span id="d-loc">—</span></div>
+      </div>
+      <div class="detail-price">
+        <div class="num" id="d-price">—</div>
+        <div class="lbl">List price · <span id="d-status">For Sale</span></div>
+      </div>
+    </div>
+
+    <div class="photo-banner" id="photo-banner">
+      <!-- filled by JS -->
+    </div>
+
+    <div class="detail-grid">
+      <div>
+        <div class="detail-section">
+          <h2>About this property</h2>
+          <p id="d-summary"></p>
+          <p>Set on a well-established stand, this property has been maintained meticulously by its current owners. Title deeds are in hand, rates and levies are paid up to date, and a Khalida agent has visited and photographed every room.</p>
+        </div>
+
+        <div class="detail-section">
+          <h2>Key facts</h2>
+          <div class="spec-grid">
+            <div class="spec-card">
+              <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9V6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v3"/><path d="M2 9v10"/><path d="M22 9v10"/><path d="M2 14h20"/></svg></div>
+              <div class="val" id="d-beds">—</div>
+              <div class="lbl">Bedrooms</div>
+            </div>
+            <div class="spec-card">
+              <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12V5a2 2 0 0 1 2-2h0a2 2 0 0 1 2 2"/><path d="M2 12h20"/><path d="M3 12v3a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-3"/></svg></div>
+              <div class="val" id="d-baths">—</div>
+              <div class="lbl">Bathrooms</div>
+            </div>
+            <div class="spec-card">
+              <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 3v18"/></svg></div>
+              <div class="val" id="d-sqft">—</div>
+              <div class="lbl">Square feet</div>
+            </div>
+            <div class="spec-card">
+              <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+              <div class="val" id="d-year">—</div>
+              <div class="lbl">Year built</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h2>Features</h2>
+          <div class="amenities-grid">
+            <div class="amenity"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v10"/><circle cx="12" cy="14" r="6"/></svg> Working borehole &amp; tank</div>
+            <div class="amenity"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6"/><path d="m4.93 10.93 4.24 4.24"/><path d="M2 18h20"/></svg> Solar with battery backup</div>
+            <div class="amenity"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Durawall &amp; electric fence</div>
+            <div class="amenity"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><line x1="6" y1="10" x2="6" y2="14"/></svg> Double lock-up garage</div>
+            <div class="amenity"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c0-5 3-9 9-9s9 4 9 9"/><circle cx="12" cy="6" r="3"/></svg> Staff quarters with ablutions</div>
+            <div class="amenity"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M5 12V8a7 7 0 0 1 14 0v4"/><path d="M5 12v4a7 7 0 0 0 14 0v-4"/></svg> Swimming pool</div>
+            <div class="amenity"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></svg> Fitted modern kitchen</div>
+            <div class="amenity"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg> Established garden</div>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h2>Location</h2>
+          <p>The neighbourhood is residential and quiet, with established homes either side and good road access to the city centre. Public transport is within walking distance; schools, churches, and shopping are all within a 10-minute drive.</p>
+          <div style="aspect-ratio: 16/8; border-radius: var(--radius-md); overflow: hidden; background-image: linear-gradient(135deg, #e8e8e8, #f5f5f5); position: relative; margin-top: 12px; border: 1px solid var(--color-hairline);">
+            <svg width="100%" height="100%" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="400" fill="#f2f2f2"/>
+              <path d="M0 220 Q200 180 400 240 T800 220 L800 400 L0 400 Z" fill="#e6efe8"/>
+              <path d="M0 280 Q200 240 400 300 T800 280 L800 400 L0 400 Z" fill="#dceadf" opacity="0.7"/>
+              <line x1="60" y1="50" x2="780" y2="120" stroke="#cccccc" stroke-width="2"/>
+              <line x1="20" y1="160" x2="780" y2="320" stroke="#cccccc" stroke-width="2"/>
+              <line x1="200" y1="20" x2="500" y2="380" stroke="#cccccc" stroke-width="2"/>
+              <circle cx="400" cy="200" r="32" fill="#c81040" opacity="0.18"/>
+              <circle cx="400" cy="200" r="14" fill="#c81040"/>
+              <circle cx="400" cy="200" r="5" fill="#fff"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h2>What's nearby</h2>
+          <div class="amenities-grid">
+            <div class="amenity"><span style="font-weight: 600; color: var(--color-primary); margin-right: 6px;">0.4 km</span> Local shopping centre</div>
+            <div class="amenity"><span style="font-weight: 600; color: var(--color-primary); margin-right: 6px;">0.9 km</span> Primary school</div>
+            <div class="amenity"><span style="font-weight: 600; color: var(--color-primary); margin-right: 6px;">1.4 km</span> Park &amp; recreation grounds</div>
+            <div class="amenity"><span style="font-weight: 600; color: var(--color-primary); margin-right: 6px;">2.2 km</span> Private hospital</div>
+            <div class="amenity"><span style="font-weight: 600; color: var(--color-primary); margin-right: 6px;">3.5 km</span> CBD &amp; main commuter routes</div>
+            <div class="amenity"><span style="font-weight: 600; color: var(--color-primary); margin-right: 6px;">18 km</span> Robert Mugabe International Airport</div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <form class="contact-card" id="agent-form">
+          <div class="agent">
+            <div class="avatar" id="agent-initial">TM</div>
+            <div>
+              <div class="name">Tendai Moyo</div>
+              <div class="role">Khalida senior agent · 8 yrs</div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-name">Your name</label>
+            <input id="cf-name" type="text" required placeholder="Jane Cooper" />
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" type="email" required placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="cf-phone">Phone (optional)</label>
+            <input id="cf-phone" type="tel" placeholder="+1 (555) 555-0100" />
+          </div>
+          <div class="field">
+            <label for="cf-msg">Message</label>
+            <textarea id="cf-msg" placeholder="I'd love to walk this property next weekend if a slot is available…"></textarea>
+          </div>
+          <button class="btn btn-primary submit" type="submit" style="width: 100%;">Request a viewing</button>
+          <div id="cf-msg-out"></div>
+          <p style="font-size: 8px; color: var(--color-muted); text-align: center; margin-top: 14px;">
+            Or call Tendai directly · <a href="tel:+2632422740836" style="color: var(--color-ink); font-weight: 600;">+263 24 2 740 836</a>
+          </p>
+        </form>
+      </aside>
+    </div>
+
+    <!-- Similar properties -->
+    <section class="section" style="padding: 64px 0 32px;">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">Similar properties</span>
+          <h2 class="section-title">You may also like.</h2>
+        </div>
+        <a href="properties.html" class="section-link">See all →</a>
+      </div>
+      <div class="property-grid" id="similar-grid"></div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <div class="logo-line"><img src="assets/khalida-mark.png" alt="Khalida Realty" /></div>
+          <p>Khalida Realty (Pvt) Ltd is a registered Zimbabwean real estate agency, founded in Harare in 2016. We sell, let, and value properties across Harare, Bulawayo, Ruwa, Kadoma, and Chitungwiza.</p>
+          <p style="margin-top: 12px; font-size: 9px; color: rgba(255,255,255,0.7);">
+            <strong style="color:#fff; font-weight:600; display:block; margin-bottom:4px;">Plaza Corner, Samora Machel / Mutley</strong>
+            Shop 60, Harare, Zimbabwe<br/>
+            <a href="tel:+2632422740836" style="color:rgba(255,255,255,0.78);">+263 24 2 740 836</a> · <a href="mailto:info@khalidarealty.co.zw" style="color:rgba(255,255,255,0.78);">info@khalidarealty.co.zw</a>
+          </p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="properties.html">All properties</a></li>
+            <li><a href="properties.html?area=Harare">Harare</a></li>
+            <li><a href="properties.html?area=Bulawayo">Bulawayo</a></li>
+            <li><a href="properties.html?area=Ruwa">Ruwa &amp; satellites</a></li>
+            <li><a href="properties.html?type=Land">Land &amp; stands</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Khalida</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="#">Our agents</a></li>
+            <li><a href="#">Newsroom</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help center</a></li>
+            <li><a href="#">List a property</a></li>
+            <li><a href="#">Buyer guide</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>© 2024 Khalida Realty (Pvt) Ltd. All rights reserved.</span>
+        <div class="links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Sitemap</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="render.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id');
+      const p = (window.KHR_PROPERTIES.find(x => x.id === id)) || window.KHR_PROPERTIES[0];
+
+      document.title = `${p.title} · Khalida Realty`;
+      document.getElementById('crumb-title').textContent = p.title;
+      document.getElementById('d-title').textContent = p.title;
+      document.getElementById('d-loc').textContent = p.location + ' · ' + p.type;
+      document.getElementById('d-price').textContent = window.KHR_FMT_PRICE(p.price);
+      document.getElementById('d-status').textContent = p.status;
+      document.getElementById('d-summary').textContent = p.summary;
+      document.getElementById('d-beds').textContent = p.beds;
+      document.getElementById('d-baths').textContent = p.baths;
+      document.getElementById('d-sqft').textContent = p.sqft.toLocaleString();
+      document.getElementById('d-year').textContent = p.year;
+
+      // Photo banner: 1 hero photo + 4 thumbs (using main photo + 4 from other listings)
+      const others = window.KHR_PROPERTIES.filter(x => x.id !== p.id).slice(0, 4);
+      const photos = [p.photo, ...others.map(o => o.photo)];
+      const banner = document.getElementById('photo-banner');
+      banner.innerHTML = photos.map((ph, i) =>
+        `<div class="ph ${i === 4 ? 'last' : ''}" style="background-image: url('${ph}');">
+          ${i === 4 ? '<button class="more"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg> Show all photos</button>' : ''}
+        </div>`
+      ).join('');
+
+      // Similar properties — same type or area
+      const similar = window.KHR_PROPERTIES
+        .filter(x => x.id !== p.id && (x.type === p.type || x.area === p.area))
+        .slice(0, 3);
+      window.KHR_RENDER_GRID('#similar-grid', similar.length ? similar : window.KHR_PROPERTIES.slice(0, 3));
+
+      // Contact form
+      document.getElementById('agent-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const out = document.getElementById('cf-msg-out');
+        const name = document.getElementById('cf-name').value.trim();
+        const email = document.getElementById('cf-email').value.trim();
+        if (!name || !email) {
+          out.innerHTML = '<div class="form-msg err">Please enter your name and email so Maria can reach you.</div>';
+          return;
+        }
+        out.innerHTML = `<div class="form-msg ok">Thanks, ${name.split(' ')[0]}. Maria will reply within a business day.</div>`;
+        document.getElementById('agent-form').reset();
+      });
+    });
+  </script>
+</body>
+</html>

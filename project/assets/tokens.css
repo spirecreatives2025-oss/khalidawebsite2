@@ -1,0 +1,305 @@
+/* ============================================================
+   Khalida Realty — Design Tokens
+   Drop this into any page:
+     <link rel="stylesheet" href="/colors_and_type.css">
+   ============================================================ */
+
+/* ----- Font face: Inter (Cereal VF substitute) ----- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ============================================================
+     COLORS
+     ============================================================ */
+
+  /* Brand & accent — sampled from the Khalida Realty wordmark */
+  --color-primary:           #c81040;   /* Khalida red — key accent, all primary CTAs */
+  --color-primary-active:    #a10833;   /* On press / pointer-down */
+  --color-primary-disabled:  #f4ccd5;   /* Pale tint for disabled CTAs */
+  --color-navy:              #0c2c52;   /* Khalida navy — wordmark base, also =ink */
+  --color-navy-deep:         #061a33;   /* Deeper navy for hover on dark surfaces */
+
+  /* Surfaces */
+  --color-canvas:            #ffffff;   /* page floor */
+  --color-surface-soft:      #f7f7f7;   /* disabled fields, hover bg */
+  --color-surface-strong:    #f2f2f2;   /* icon-button surface */
+
+  /* Hairlines & borders */
+  --color-hairline:          #dddddd;
+  --color-hairline-soft:     #ebebeb;
+  --color-border-strong:     #c1c1c1;
+
+  /* Text */
+  --color-ink:               #0c2c52;   /* primary text — Khalida navy */
+  --color-body:              #3f4a5e;   /* long-form body (navy-tinted gray) */
+  --color-muted:             #6a7280;   /* sub-labels, captions */
+  --color-muted-soft:        #9aa1ad;   /* disabled link text */
+  --color-star-rating:       #0c2c52;   /* stars render in navy ink */
+  --color-on-primary:        #ffffff;   /* text on Khalida red */
+
+  /* Semantic */
+  --color-error-text:        #c13515;
+  --color-error-text-hover:  #b32505;
+  --color-legal-link:        #428bff;
+
+  /* Scrim */
+  --color-scrim:             rgba(0, 0, 0, 0.5);
+
+  /* ============================================================
+     TYPOGRAPHY
+     ============================================================ */
+
+  --font-family-base:
+    'Airbnb Cereal VF', 'Inter', 'Circular',
+    -apple-system, system-ui, Roboto, 'Helvetica Neue', sans-serif;
+
+  --font-family-display: var(--font-family-base);
+
+  /* Type scale tokens — size / weight / line-height / letter-spacing */
+  --type-rating-display-size:    64px;
+  --type-rating-display-weight:  700;
+  --type-rating-display-lh:      1.1;
+  --type-rating-display-ls:      -1px;
+
+  --type-display-xl-size:        28px;
+  --type-display-xl-weight:      700;
+  --type-display-xl-lh:          1.43;
+
+  --type-display-lg-size:        22px;
+  --type-display-lg-weight:      500;
+  --type-display-lg-lh:          1.18;
+  --type-display-lg-ls:          -0.44px;
+
+  --type-display-md-size:        21px;
+  --type-display-md-weight:      700;
+  --type-display-md-lh:          1.43;
+
+  --type-display-sm-size:        20px;
+  --type-display-sm-weight:      600;
+  --type-display-sm-lh:          1.20;
+  --type-display-sm-ls:          -0.18px;
+
+  --type-title-md-size:          16px;
+  --type-title-md-weight:        600;
+  --type-title-md-lh:            1.25;
+
+  --type-title-sm-size:          16px;
+  --type-title-sm-weight:        500;
+  --type-title-sm-lh:            1.25;
+
+  --type-body-md-size:           16px;
+  --type-body-md-weight:         400;
+  --type-body-md-lh:             1.5;
+
+  --type-body-sm-size:           14px;
+  --type-body-sm-weight:         400;
+  --type-body-sm-lh:             1.43;
+
+  --type-caption-size:           14px;
+  --type-caption-weight:         500;
+  --type-caption-lh:             1.29;
+
+  --type-caption-sm-size:        13px;
+  --type-caption-sm-weight:      400;
+  --type-caption-sm-lh:          1.23;
+
+  --type-badge-size:             11px;
+  --type-badge-weight:           600;
+  --type-badge-lh:               1.18;
+
+  --type-micro-label-size:       12px;
+  --type-micro-label-weight:     700;
+  --type-micro-label-lh:         1.33;
+
+  --type-uppercase-tag-size:     8px;
+  --type-uppercase-tag-weight:   700;
+  --type-uppercase-tag-lh:       1.25;
+  --type-uppercase-tag-ls:       0.32px;
+
+  --type-button-md-size:         16px;
+  --type-button-md-weight:       500;
+  --type-button-md-lh:           1.25;
+
+  --type-button-sm-size:         14px;
+  --type-button-sm-weight:       500;
+  --type-button-sm-lh:           1.29;
+
+  --type-link-size:              14px;
+  --type-link-weight:            400;
+  --type-link-lh:                1.43;
+
+  --type-nav-link-size:          16px;
+  --type-nav-link-weight:        600;
+  --type-nav-link-lh:            1.25;
+
+  /* ============================================================
+     SPACING (4px base · 2px micro-step)
+     ============================================================ */
+  --space-xxs:      2px;
+  --space-xs:       4px;
+  --space-sm:       8px;
+  --space-md:       12px;
+  --space-base:     16px;
+  --space-lg:       24px;
+  --space-xl:       32px;
+  --space-xxl:      48px;
+  --space-section:  64px;
+
+  /* ============================================================
+     RADII
+     ============================================================ */
+  --radius-sm:    8px;     /* buttons, inputs */
+  --radius-md:    14px;    /* property cards, host cards, reservation card */
+  --radius-lg:    24px;
+  --radius-xl:    32px;    /* category strip */
+  --radius-full:  9999px;  /* search bar, heart, orb, NEW badge */
+
+  /* ============================================================
+     ELEVATION — one tier only
+     ============================================================ */
+  --shadow-card:
+    rgba(0, 0, 0, 0.02) 0 0 0 1px,
+    rgba(0, 0, 0, 0.04) 0 2px 6px 0,
+    rgba(0, 0, 0, 0.10) 0 4px 8px 0;
+
+  /* ============================================================
+     MOTION
+     ============================================================ */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --dur-hover:     150ms;
+  --dur-float:     250ms;
+  --dur-dropdown:  300ms;
+
+  /* ============================================================
+     LAYOUT
+     ============================================================ */
+  --content-max:        1280px;
+  --content-max-listing: 1080px;
+  --nav-height:         80px;
+}
+
+/* ============================================================
+   BASE RESET + SEMANTIC ELEMENT MAPPINGS
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-family-base);
+  font-size: var(--type-body-md-size);
+  font-weight: var(--type-body-md-weight);
+  line-height: var(--type-body-md-lh);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  font-size: var(--type-display-xl-size);
+  font-weight: var(--type-display-xl-weight);
+  line-height: var(--type-display-xl-lh);
+  color: var(--color-ink);
+  margin: 0;
+}
+
+h2 {
+  font-size: var(--type-display-md-size);
+  font-weight: var(--type-display-md-weight);
+  line-height: var(--type-display-md-lh);
+  color: var(--color-ink);
+  margin: 0;
+}
+
+h3 {
+  font-size: var(--type-display-sm-size);
+  font-weight: var(--type-display-sm-weight);
+  line-height: var(--type-display-sm-lh);
+  letter-spacing: var(--type-display-sm-ls);
+  color: var(--color-ink);
+  margin: 0;
+}
+
+h4 {
+  font-size: var(--type-title-md-size);
+  font-weight: var(--type-title-md-weight);
+  line-height: var(--type-title-md-lh);
+  color: var(--color-ink);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  color: var(--color-ink);
+}
+
+a {
+  color: var(--color-ink);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+small {
+  font-size: var(--type-caption-sm-size);
+  color: var(--color-muted);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+img { display: block; max-width: 100%; }
+
+/* ============================================================
+   UTILITY: Common component shells
+   (use as starting points; override per-instance)
+   ============================================================ */
+.khr-btn-primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-radius: var(--radius-sm);
+  padding: 14px 24px;
+  height: 48px;
+  font-size: var(--type-button-md-size);
+  font-weight: var(--type-button-md-weight);
+  line-height: 1;
+  transition: background var(--dur-hover) var(--ease-standard);
+}
+.khr-btn-primary:active { background: var(--color-primary-active); }
+.khr-btn-primary:disabled {
+  background: var(--color-primary-disabled);
+  cursor: not-allowed;
+}
+
+.khr-btn-secondary {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  border: 1px solid var(--color-ink);
+  border-radius: var(--radius-sm);
+  padding: 14px 24px;
+  height: 48px;
+  font-size: var(--type-button-md-size);
+  font-weight: var(--type-button-md-weight);
+  transition: background var(--dur-hover) var(--ease-standard);
+}
+.khr-btn-secondary:hover { background: var(--color-surface-soft); }
+
+.khr-tag-new {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 6px;
+  border-radius: var(--radius-full);
+  background: var(--color-ink);
+  color: var(--color-on-primary);
+  font-size: var(--type-uppercase-tag-size);
+  font-weight: var(--type-uppercase-tag-weight);
+  letter-spacing: var(--type-uppercase-tag-ls);
+  line-height: var(--type-uppercase-tag-lh);
+  text-transform: uppercase;
+}
