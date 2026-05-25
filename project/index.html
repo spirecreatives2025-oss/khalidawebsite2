@@ -6,13 +6,16 @@
 <title>Khalida Realty — Your next home is waiting</title>
 <link rel="icon" type="image/svg+xml" href="assets/khalida-pin.svg" />
 <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="animations.css" />
 </head>
-<body data-screen-label="01 Home" style="font-size: 8px">
+<body data-screen-label="01 Home">
 
   <!-- ============ TOP NAV ============ -->
   <header class="topnav">
     <div class="topnav-inner">
-      <a href="index.html" class="brand" aria-label="Khalida Realty home"><img src="assets/khalida-mark-compact.png" alt="Khalida Realty" /></a>
+      <a href="index.html" class="brand" aria-label="Khalida Realty home">
+        <img src="assets/khalida-mark-compact.png" alt="Khalida Realty" />
+      </a>
       <nav class="navlinks">
         <a href="index.html" class="navlink active">Home</a>
         <a href="about.html" class="navlink">About Us</a>
@@ -25,9 +28,24 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
         </button>
         <a href="properties.html" class="btn btn-primary">Explore properties</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="bars">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
       </div>
     </div>
   </header>
+
+  <!-- Mobile nav drawer -->
+  <nav class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <a href="index.html" class="active" style="--i:0">Home</a>
+    <a href="about.html" style="--i:1">About Us</a>
+    <a href="properties.html" style="--i:2">Listings</a>
+    <a href="about.html#team" style="--i:3">Our Team</a>
+    <a href="contact.html" style="--i:4">Contact Us</a>
+    <a href="properties.html" class="btn btn-primary mobile-cta" style="--i:5">Explore properties</a>
+  </nav>
 
   <!-- ============ HERO ============ -->
   <section class="hero" id="hero" data-variant="centered">
@@ -92,16 +110,16 @@
   <!-- ============ FEATURED PROPERTIES ============ -->
   <section class="section pad-top-extra">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-animate="fade-up">
         <div>
           <span class="section-eyebrow">Featured listings</span>
           <h2 class="section-title">Homes that caught our eye this week.</h2>
           <p class="section-sub">A handful of the most quietly extraordinary properties currently listed with Khalida — handpicked by our agents on the ground.</p>
         </div>
-        <a href="properties.html" class="section-link">View all listings →</a>
+        <a href="properties.html" class="section-link">View all listings</a>
       </div>
 
-      <div class="property-grid" id="featured-grid"><!-- cards injected by JS --></div>
+      <div class="property-grid" id="featured-grid" data-stagger></div>
     </div>
   </section>
 
@@ -109,18 +127,18 @@
   <section class="trust">
     <div class="wrap">
       <div class="trust-grid">
-        <div class="trust-photo" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=85');">
+        <div class="trust-photo" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=85');" data-animate="fade-right">
           <div class="floating-stat">
             <div class="num">10 yrs</div>
             <div class="lbl">trusted by Zimbabwean homeowners and businesses</div>
           </div>
         </div>
-        <div>
+        <div data-animate="fade-left">
           <span class="section-eyebrow">Why Khalida</span>
           <h2 class="section-title">A registered Zimbabwean agency — sales, lettings, and valuations under one roof.</h2>
           <p class="section-sub">Operating from our Plaza Corner office in central Harare, Khalida Realty has been pairing buyers, tenants, and sellers since 2016.</p>
 
-          <div class="trust-points">
+          <div class="trust-points" data-stagger>
             <div class="trust-point">
               <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9.5 8 10 4.5-.5 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
               <div>
@@ -158,14 +176,14 @@
   <!-- ============ RECENT LISTINGS ============ -->
   <section class="section">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-animate="fade-up">
         <div>
           <span class="section-eyebrow">Recent listings</span>
           <h2 class="section-title">New on Khalida.</h2>
         </div>
-        <a href="properties.html" class="section-link">Browse all →</a>
+        <a href="properties.html" class="section-link">Browse all</a>
       </div>
-      <div class="property-grid" id="recent-grid"></div>
+      <div class="property-grid" id="recent-grid" data-stagger></div>
     </div>
   </section>
 
@@ -202,7 +220,7 @@
           <h4>Khalida</h4>
           <ul>
             <li><a href="about.html">About us</a></li>
-            <li><a href="#">Our agents</a></li>
+            <li><a href="about.html#team">Our agents</a></li>
             <li><a href="#">Newsroom</a></li>
             <li><a href="#">Careers</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -240,6 +258,9 @@
 
   <script src="data.js"></script>
   <script src="render.js"></script>
+
+  <script src="site.js"></script>
+
   <script type="text/babel" src="tweaks-panel.jsx"></script>
   <script type="text/babel" src="home-tweaks.jsx"></script>
 </body>
